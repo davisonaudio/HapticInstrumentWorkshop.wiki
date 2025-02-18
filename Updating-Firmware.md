@@ -14,7 +14,11 @@ Steps:
 
 4. Open the Teensy Loader application and (once open) press the boot button (shown below) on the Teensy 4.0 board to enter the boot loader
 
+![Teensy 4.0 bootloader button](/images/teensyBootloaderButton.jpg)
+
 5. Select "Open HEX File" (top left button) and browse to the downloaded .hex file.
+
+![Teensy Loader Open HEX File Screenshot](/images/TeensyLoaderOpenHexScreenshot.png)
 
 6. Click "Program" and then, once it is finished, click "Reboot".
 
