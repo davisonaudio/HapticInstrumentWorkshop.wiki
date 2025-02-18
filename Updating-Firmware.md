@@ -4,7 +4,7 @@ New firmware will be released as a .hex file and can be found in the [Releases](
 
 The file can be uploaded to the Teensy 4.0 using [Teensy Loader](https://www.pjrc.com/teensy/loader.html).
 
-Steps:
+# Update Procedure
 
 1. Download [Teensy Loader](https://www.pjrc.com/teensy/loader.html) for your operating system (Mac, Windows, or Ubuntu Linux).
 
