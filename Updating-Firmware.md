@@ -18,7 +18,7 @@ Steps:
 
 5. Select "Open HEX File" (top left button) and browse to the downloaded .hex file.
 
-![Teensy Loader Open HEX File Screenshot](/images/TeensyLoaderOpenHexScreenshot.png)
+[[/images/TeensyLoaderOpenHexScreenshot.png|alt=Teensy Loader Open HEX File Screenshot]]
 
 6. Click "Program" and then, once it is finished, click "Reboot".
 
