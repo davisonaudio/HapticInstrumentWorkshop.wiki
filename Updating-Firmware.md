@@ -22,4 +22,4 @@ The file can be uploaded to the Teensy 4.0 using [Teensy Loader](https://www.pjr
 
 6. Click "Program" and then, once it is finished, click "Reboot".
 
-7. Check your board is working as expected and displaying the correct version number in a serial monitor. All done!
+7. Check your board is working as expected and displaying the correct version number in a serial monitor or using the [control panel website](https://davisonaudio.github.io/HapticInstrumentWorkshop/). All done!
