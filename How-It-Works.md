@@ -1,3 +1,7 @@
+An overview of the foundations of this research can be seen in [this presentation from NIME 2024](https://youtu.be/M4yecpsxrYo?si=h0v3_xFY2GbRbnmm). The NIME paper can also be found below.
+
+**Note:** The concepts from the NIME paper are transferrable to the system used in this study however a different hardware system is used. Rather than actuating with a current source and sensing voltage, as in the NIME paper, the study hardware kit actuates with a voltage source and senses current. This simplifies the implementation, as it can utilise a single IC for amplification and current sensing.
+
 # Actuation
 
 # Excitation Signal
