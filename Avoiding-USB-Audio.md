@@ -9,7 +9,7 @@ Note: the Teensy audio library uses 128 sample buffers at ~44.1kHz. This means e
 
 2. Use the Teensy Audio Shield to connect to other audio devices/interfaces
 
-3. Use the iMX-RT1062's MQS (Medium Quality Sound) output
+3. Use the iMX-RT1062's [MQS (Medium Quality Sound)](https://www.pjrc.com/teensy/gui/?info=AudioOutputMQS) output
 
 4. Content a different embedded platform to the Teensy via i2s
 
