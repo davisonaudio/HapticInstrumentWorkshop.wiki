@@ -17,6 +17,12 @@ If something isn't working with the hardware device, it's worth going through a 
 # Inbuilt LED Heartbeat
 The inbuilt LED will blink as long as the Teensy is running. The blinking rate will change if certain errors have occurred, providing a basic way of checking for certain errors. These are detailed below:
 
-
+| Off time (ms) | On Time (ms) |                   Use |
+|--------------:|-------------:|----------------------:|
+|          1000 |         1000 |           Normal Mode |
+|           100 |          100 |            Debug Mode |
+|           500 |          500 | Amp IC Not Configured |
+|           250 |          250 |     Play buffer error |
+|        10,000 |       10,000 |           Other Error |
 
 # Serial Logging
